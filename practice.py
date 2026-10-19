@@ -7,6 +7,21 @@ print("Every second character of string is",string[1:length:2])
 print("The string after excluding first and last character is ",string[1:length - 1:1])'''
 
 
-line = "this is awesome for everybody"
-print(line.upper())
+'''line = "Python is an amazing language!"
+a = line.upper()
+b = a.lower()
+print(a)
+print(b)
+print(b.count('a'))
+print(b.replace(" ","--"))
+print(line.startswith("Python"))
+print(line.endswith("!"))
+'''
 
+email = input("Enter your Email :  ")
+print("@" in email)
+print("." in email)
+print(email.endswith(".com"))
+print(email.index("@"))
+print(email.split("@")[0])
+                     
