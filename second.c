@@ -1843,7 +1843,7 @@ int main()
     return 0;
 }*/
 
-#include <stdio.h>
+/*#include <stdio.h>
 int sunny(int n)
 {
     if (n <= 0)
@@ -1870,5 +1870,13 @@ int main()
     {
         printf("OUCH!!");
     }
+    return 0;
+}*/
+
+#include <stdio.h>
+
+int main()
+{
+    printf("HELLO WORLD");
     return 0;
 }
