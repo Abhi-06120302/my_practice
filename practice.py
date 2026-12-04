@@ -26,9 +26,6 @@ print(email.index("@"))
 print(email.split("@")[0])'''
 
 
-a = input("Enter a line :")
-print(a.count(a))
-print(a.count(" "))
-print(a.count("a"))
-print(a.str[0:5:1])
-print(a.str[5:-1:1])
+print("Hello World")
+print("The Greatest of all time.")
+print("Start" + "End")
